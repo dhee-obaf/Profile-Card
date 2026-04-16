@@ -1,0 +1,54 @@
+body{
+    font-family: 'Times New Roman', Times, serif;
+    margin: 0;
+    padding: 20px;
+    background: #fcfdff;
+}
+
+article{
+    max-width: 600px;
+    margin:auto;
+    background:#e6e6e6;
+    padding:16px;
+    border-radius:12px;
+    display:flex;
+    flex-direction: row;
+    gap:12px;
+}
+
+@media(min-width:768px){
+    article { 
+        flex-direction:row; 
+    }
+}
+
+figure { 
+    margin:0; 
+    text-align:center; 
+}
+
+img { 
+    width:120px; 
+    border-radius:50%; 
+}
+
+p{
+    font-family: 'Courier New', Courier, monospace;
+}
+
+section { 
+    margin-top:10px; 
+}
+
+ul { 
+    padding-left:20px; 
+    margin:4px 0; 
+}
+
+a { 
+    color:#2563eb;
+}
+
+a:focus { 
+    outline:2px solid black; 
+}

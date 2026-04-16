@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Profile Card</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <article data-testid="test-profile-card">
+        <figure>
+            <img src="./images/Me_2.jpg" alt="A photo of me smiling" data-testid="test-user-avatar"/>
+        </figure>
+        <div>
+            <header>
+                <h2 data-testid="test-user-name">Dhee</h2>
+            </header>
+            <p data-testid="test-user-bio">
+                I'm a Front Developer with a sauce.
+            </p>
+            <div 
+                data-testid="test-user-time" 
+                aria-live="polite"
+                id="time">
+            </div>
+            <nav data-testid="test-user-social-links" aria-label="Social links">
+                <a href="#" target="_blank" data-testid="test-user-social-Instagram">Instagram</a>
+                <a href="#" target="_blank" data-testid="test-user-social-Github">Github</a>
+            </nav>
+            <section>
+                <h3>My Hobbies</h3>
+                <ul data-testid="test-user-hobbies">
+                    <li>Coding</li>
+                    <li>Watching Movies</li>
+                </ul>
+            </section>
+            <section>
+                <h3>My Dislikes</h3>
+                <ul data-testid="test-user-dislikes">
+                    <li>Poor UI/UX</li>
+                    <li>Slow Apps</li>
+                </ul>
+            </section>
+        </div>
+    </article>
+    <script src="./js/script.js"></script>
+</body>
+</html>
